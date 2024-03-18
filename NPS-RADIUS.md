@@ -1,4 +1,4 @@
-Probleme Pare Windows WS 2019 :
+Probleme Pare Feu Windows WS 2019 :
 
 Get-NetFirewallRule | where DisplayName -like "\*RADIUS\*" et vérifier que le group est bien à ANY au lieu de IAS
 
