@@ -54,7 +54,7 @@ Activer les journaux de connexion NPS pour débugger : (Prévoir une GPO avec un
 
 gpedit.msc puis dans auditer le serveur nps cocher succès et échec dans un premier temps puis  une fois le NPS validé on coche seulement échec
 
-![](https://github.com/Scorpa69/Scorpa69.github.io/2024-03-18 12_25_55-NPS RADIUS _ Wiki.js – Brave.jpg)
+![](https://github.com/Scorpa69/Scorpa69.github.io/blob/main/2024-03-18%2012_25_55-NPS%20RADIUS%20_%20Wiki.js%20%E2%80%93%20Brave.jpg)
 
 POUR VOIR SI C'EST ACTIVÉ :
 
