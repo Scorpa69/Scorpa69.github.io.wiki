@@ -1,1 +1,1 @@
-Welcome to the Scp69 Wiki!
+## Welcome to the Scp69 Wiki!
