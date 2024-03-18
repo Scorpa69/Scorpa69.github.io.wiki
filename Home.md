@@ -1,1 +1,1 @@
-Welcome to the Scorpa69.github.io wiki!
+Welcome to the Scp69 Wiki!
