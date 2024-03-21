@@ -38,7 +38,7 @@ Dism /get-wiminfo /wimfile:c:\\sources\\install.wim => pour connaitre le numéro
 
 Install-WindowsFeature Server-Gui-Mgmt-Infra,Server-Gui-Shell –Source wim:c:\\sources\\install.wim:2 (est le numéro de l'index voulu)
 
-## Installer l'interface graphique sur un serveur core (sans licence volume): (les roles sont présents mais pas activer)
+## Installer l'interface graphique sur un serveur core (sans licence volume): (les roles sont présents mais pas activer))
 
 Add-WindowsFeature Server-Gui-Shell, Server-Gui-Mgmt-Infra
 
