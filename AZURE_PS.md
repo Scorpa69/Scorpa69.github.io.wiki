@@ -26,7 +26,7 @@ Connect-AzAccount -Tenant xxxx
 disConnect-AzAccount
 ```
 
-# Copy a azure SQL DB between azure sql pool server :
+# Copy a azure SQL DB between azure sql server :
 
 ```plaintext
 New-AzSqlDatabaseCopy -ResourceGroupName "<resourceGroup>" -ServerName $sourceserver -DatabaseName "<databaseName>" -CopyResourceGroupName "myResourceGroup" -CopyServerName $targetserver -CopyDatabaseName "CopyOfMySampleDatabase"
