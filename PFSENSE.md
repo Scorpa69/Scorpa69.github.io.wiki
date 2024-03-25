@@ -10,8 +10,10 @@
     pkg install qemu-guest-agent
     ```
  4. ```plaintext
+    pkg install nano
+ 5. ```plaintext
     service qemu-guest-agent start
     ```
- 5. ```plaintext
+ 6. ```plaintext
     nano /etc/rc.conf.local
     ```
