@@ -2,7 +2,7 @@
 ## Dans system advanced miscallenous
  1. Activer AES-NI
  2. Do not send to netgate
- 3. Paaser en mode RAM
+ 3. Passer en mode RAM
 ## Dans system advanced admin access
  1. activer ssh
  2. connexion ssh en admin@ippfsense
